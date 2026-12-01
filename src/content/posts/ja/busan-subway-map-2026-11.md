@@ -54,15 +54,13 @@ draft: false
 
 ## すぐダウンロード
 
-すべて釜山交通公社の元ファイルです。印刷しやすいように、同じ画像をPDFにしたものも用意しました。
+すべて釜山交通公社の元ファイルです。印刷しやすいように、同じ画像をPDFにしたものも用意しました。画像はスマホ保存用、PDFは印刷用で、どれも2.5MB以下です。
 
-| 路線図 | 画像（スマホ用） | PDF（印刷用） |
-| --- | --- | --- |
-| 観光路線図（韓・英・中・日、2024年9月） | [JPGをダウンロード（2.5MB）](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.jpg) | [PDFをダウンロード（2.5MB）](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.pdf) |
-| 日本語路線図（2021年12月） | [PNGをダウンロード（0.2MB）](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.png) | [PDFをダウンロード（0.3MB）](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.pdf) |
-| 駅番号つき路線図（韓・英、2024年9月） | [JPGをダウンロード（0.7MB）](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.jpg) | [PDFをダウンロード（0.7MB）](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.pdf) |
-| 英語路線図（2021年12月） | [PNGをダウンロード（0.3MB）](/downloads/busan-subway-map/busan-metro-map-english-20211231.png) | [PDFをダウンロード（0.4MB）](/downloads/busan-subway-map/busan-metro-map-english-20211231.pdf) |
-| 中国語路線図（簡体字、2021年12月） | [PNGをダウンロード（0.2MB）](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.png) | [PDFをダウンロード（0.3MB）](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.pdf) |
+- **観光路線図**（韓・英・中・日、2024年9月）：[JPG](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.jpg)・[PDF](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.pdf)
+- **日本語路線図**（2021年12月）：[PNG](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.png)・[PDF](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.pdf)
+- **駅番号つき路線図**（韓・英、2024年9月）：[JPG](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.jpg)・[PDF](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.pdf)
+- **英語路線図**（2021年12月）：[PNG](/downloads/busan-subway-map/busan-metro-map-english-20211231.png)・[PDF](/downloads/busan-subway-map/busan-metro-map-english-20211231.pdf)
+- **中国語路線図**（簡体字、2021年12月）：[PNG](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.png)・[PDF](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.pdf)
 
 元データは公共データポータルの[釜山交通公社 都市鉄道路線図](https://www.data.go.kr/data/15054957/fileData.do)と[都市鉄道多言語路線図（韓英中日）](https://www.data.go.kr/data/15054958/fileData.do)のページにあります。どちらも利用許諾範囲は「制限なし」と表示されています。
 

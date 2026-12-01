@@ -53,15 +53,15 @@ Busan has become one of the busiest second cities in Korea for foreign visitors.
 
 ## Download
 
-All files are the originals from Busan Transportation Corporation. We also saved each image as a PDF so it prints in one click.
+All files are the originals from Busan Transportation Corporation. We also saved each image as a PDF so it prints in one click. Every file is 2.5MB or smaller.
 
-| Map | Image (for your phone) | PDF (for printing) |
+| Map | Image | PDF |
 | --- | --- | --- |
-| Tourist map (KO/EN/ZH/JA, Sept 2024) | [Download JPG (2.5MB)](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.jpg) | [Download PDF (2.5MB)](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.pdf) |
-| Line map with station numbers (KO/EN, Sept 2024) | [Download JPG (0.7MB)](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.jpg) | [Download PDF (0.7MB)](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.pdf) |
-| English map (Dec 2021) | [Download PNG (0.3MB)](/downloads/busan-subway-map/busan-metro-map-english-20211231.png) | [Download PDF (0.4MB)](/downloads/busan-subway-map/busan-metro-map-english-20211231.pdf) |
-| Chinese map (中文, Dec 2021) | [Download PNG (0.2MB)](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.png) | [Download PDF (0.3MB)](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.pdf) |
-| Japanese map (日本語, Dec 2021) | [Download PNG (0.2MB)](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.png) | [Download PDF (0.3MB)](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.pdf) |
+| Tourist map (KO/EN/ZH/JA, Sept 2024) | [JPG](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.jpg) | [PDF](/downloads/busan-subway-map/busan-metro-tourist-map-4languages-20240930.pdf) |
+| Line map with station numbers (KO/EN, Sept 2024) | [JPG](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.jpg) | [PDF](/downloads/busan-subway-map/busan-metro-line-map-korean-english-20240930.pdf) |
+| English map (Dec 2021) | [PNG](/downloads/busan-subway-map/busan-metro-map-english-20211231.png) | [PDF](/downloads/busan-subway-map/busan-metro-map-english-20211231.pdf) |
+| Chinese map (中文, Dec 2021) | [PNG](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.png) | [PDF](/downloads/busan-subway-map/busan-metro-map-chinese-simplified-20211231.pdf) |
+| Japanese map (日本語, Dec 2021) | [PNG](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.png) | [PDF](/downloads/busan-subway-map/busan-metro-map-japanese-20211231.pdf) |
 
 The source pages are Korea's Public Data Portal entries for the [Busan urban railway route maps](https://www.data.go.kr/data/15054957/fileData.do) and the [multilingual route maps](https://www.data.go.kr/data/15054958/fileData.do). Both list the usage scope as "no restrictions".
 
