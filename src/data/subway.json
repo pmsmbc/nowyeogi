@@ -305,6 +305,18 @@
     "ja": "長堀鶴見緑地線",
     "color": "#A9CC51"
   },
+  "imazatosuji": {
+    "ko": "이마자토스지선",
+    "en": "Imazatosuji Line",
+    "ja": "今里筋線",
+    "color": "#EE7B1A"
+  },
+  "newtram": {
+    "ko": "뉴트램(난코포트타운선)",
+    "en": "New Tram (Nanko Port Town Line)",
+    "ja": "ニュートラム（南港ポートタウン線）",
+    "color": "#00A0DE"
+  },
   "osakaloop": {
     "ko": "JR 오사카 순환선",
     "en": "JR Osaka Loop Line",
